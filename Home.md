@@ -56,12 +56,13 @@ Nous avons baser notre travail sur  trois versions de ce logiciel:
 1. L’autre offrant du syntax-highlighting pour l’édition du code python, et un drag’n drop achevé [https://github.com/kevinperrot/Demacian-tanks].
 1. Une troisième où les fenêtres sont redimensionnables et ergonomiques [https://github.com/pja35/TorTank].
 
+***
 
-## L'architecture de l'application:  
-![](https://github.com/zaydhach/JavaBotV2/blob/IterF/ThinkTank-master/Rapports/Diagramme%20final.png)
-## Les packages:
+# L'architecture de l'application:  
+![](https://github.com/pja35/JavaBotV2/blob/master/ThinkTank-master/Rapports/Diagramme%20final.png)
+# Les packages:
 
-### Graphics:
+## Graphics:
 Le rôle de la partie graphique dans le projet Javabot est d'assurer l'affichage des différents éléments du jeu original Pybotwar. Notre version du jeu Pybotwar se doit d'être plus jolie graphiquement et mieux pensée afin que l'utilisateur puisse s'y retrouver facilement. L'interface est une donnée importante surtout lorsque le produit est destiné au un public non-averti. 
 * **MainWindow:** elle se charge d'afficher le jeu. Cette fenêtre représente l'interface que verra l'utilisateur en lançant l'application.  
 * **PanneauDessin:** elle dessine les différents éléments qui devront être visible à l’intérieur de la fenêtre principale.  
@@ -70,7 +71,7 @@ Le rôle de la partie graphique dans le projet Javabot est d'assurer l'affichage
 * **Sprite:** c'est une simple classe qui permet de lire toutes les images qui s'affichent sur l'interface.  
 * **SpriteSet:** elle d'initialiser une liste de tanks et de charger le images de ces derniers.  
 
-### Intelligences:
+## Intelligences:
 Le but du module d'intelligences artificielles est de charger des scripts utilisateurs et d'en déduire les actions que les tanks effectuerons pour les communiquer au module qui gère la physique du jeu.  
 
 Le cahier des charges spécifiant que les scripts doivent pouvoir être écrit dans le langage python, et comme l'équipe de développement est peu familiarisée avec ce langage, nous avons choisi d'effectuer la majorité de la programmation en langage Java, puis d'interfacer les scripts pythons utilisateurs avec ce langage.  
@@ -80,7 +81,7 @@ Le cahier des charges spécifiant que les scripts doivent pouvoir être écrit d
 * **Action:** énumération des actions pouvant être choisis par les scripts IA.  
 * **Script: c'est une classe qui contient les instructions et attribue le chemin du fichier script sélectionné. Elle permet aussi de générer des fichiers .py temporaires**.  
 
-### Physics:
+## Physics:
 Le module physique est au cœur du projet car il définit les règles du jeu. En effet, il génère le terrain et tous les objets qui s'y trouvent et coordonne leurs actions. Ce module interagit fortement avec le module d'intelligence artificielle pour les actions des tanks et avec le module graphique auquel il transmet tous les informations nécessaire à l'affichage.  
 * **Physique:** elle est chargée des interactions avec les autres modules. Elle contient des méthodes pour interagir avec les classes hors du package et l’énumération des type qui compose le terrain.  
 * **Terrain:** contient la matrice d'objet et gère leurs créations et déplacements.  
@@ -94,7 +95,7 @@ Le module physique est au cœur du projet car il définit les règles du jeu. En
 * **Direction:**  permet de donner la direction d'un mobile.  
 * **TestPhysics:** elle contient les différent jeu de test.
 
-### Sensors:
+## Sensors:
 
 Ce package se comporte comme un radar du tank. Il permet de définir l'orientation, la position du tank et calcul la distance qui le sépare d'un obstacle.
 
