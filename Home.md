@@ -67,8 +67,8 @@ Le rôle de la partie graphique dans le projet Javabot est d'assurer l'affichage
 * **PanneauDessin:** elle dessine les différents éléments qui devront être visible à l’intérieur de la fenêtre principale.  
 * **GraphiqueInterface:** 
 * **GraphiqueCreateTank:** elle permet d'ajouter et de modifier un tank en lui attribuant une couleur et un nom.  
-* **Sprite:**.  
-* **SpriteSet:**.  
+* **Sprite:** c'est une simple classe qui permet de lire toutes les images qui s'affichent sur l'interface.  
+* **SpriteSet:** elle d'initialiser une liste de tanks et de charger le images de ces derniers.  
 
 ### Intelligences:
 Le but du module d'intelligences artificielles est de charger des scripts utilisateurs et d'en déduire les actions que les tanks effectuerons pour les communiquer au module qui gère la physique du jeu.  
@@ -77,8 +77,8 @@ Le cahier des charges spécifiant que les scripts doivent pouvoir être écrit d
 * **Intelligence:** elle charge les scripts pythons utilisateurs, puis les exécutent sur un thread dédié avec l'interpréteur de python pour java Jypthon.  
 * **TankRemote:** elle génère des « télécommandes » permettant aux scripts pythons de piloter leurs tanks respectifs.  
 * **Intelligences:** elle génère les Intelligences (classe **Intelligence**), les met dans une liste et les supervises.  
-* **Action:**.  
-* **Script:**.  
+* **Action:** énumération des actions pouvant être choisis par les scripts IA.  
+* **Script: c'est une classe qui contient les instructions et attribue le chemin du fichier script sélectionné. Elle permet aussi de générer des fichiers .py temporaires**.  
 
 ### Physics:
 Le module physique est au cœur du projet car il définit les règles du jeu. En effet, il génère le terrain et tous les objets qui s'y trouvent et coordonne leurs actions. Ce module interagit fortement avec le module d'intelligence artificielle pour les actions des tanks et avec le module graphique auquel il transmet tous les informations nécessaire à l'affichage.  
@@ -98,16 +98,17 @@ Le module physique est au cœur du projet car il définit les règles du jeu. En
 
 Ce package se comporte comme un radar du tank. Il permet de définir l'orientation, la position du tank et calcul la distance qui le sépare d'un obstacle.
 
-## Le manuel de l'utilisation:
 
-### Mode Dev:
+# Le manuel de l'utilisation:
+
+## Mode Dev:
   Pour y accéder, il faut clicker sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Code-50.png).  
   Dans ce mode, l'utilisateur pourra rajouter des tanks en cliquant sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Plus%20Math-50.png). Une fenêtre s'affiche pour permettre l'ajout d'un nouveau tank tout en lui affectant un nom et une couleur qu'on choisi depuis une palette.  
   
   Pour rajouter un script dans un tank, il faudra l'écrire dans l'éditeur de code en dessous de la liste des tanks. Juste en dessous de l'éditeur, il y a une petite page qui contient des instructions qui peuvent aider l'utilisateur pour faire bouger le tank auquel il affecte le code source.  
   Il est possible d'importer un script qui existe déjà sur la machine en appuyant sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Add%20File-50.png). 
 
-### Mode Jeu:  
+## Mode Jeu:  
   Pour y accéder, il faut clicker sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Controller-50'.png).  
   
   Dans ce mode, l'utilisateur peut glisser les tanks programmés pour que ces derniers bougent selon le script qu'on leur a donné. Il pourra aussi modifier un tank en faisant un clic droit dessus, une fenêtre s'affiche pour permettre de changer le nom et la couleur.  
@@ -115,13 +116,21 @@ Ce package se comporte comme un radar du tank. Il permet de définir l'orientati
   Pour ce faire, l'utilisateur doit appuyer sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Sleep%20Mode-50.png) . Et pour arrêter les tanks il faudra appuyer sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Start-50.png)  
 
 
-### Mode Debug:
+## Mode Debug:
   Pour y accéder, il faut clicker sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Bug-50.png).  
 
   Dans ce mode, l'utilisateur pour code et jouer au même temps car il regroupe les deux modes Jeu et Dev. On pourra aussi savoir si on a des erreurs dans le script grâce à la console qui affiche la sortie du code exécuté.
 
+# La liste des bugs:  
 
-## TODO:
+* **La redimensionnalité de l'arène:** quand on switch en mode Jeu, le panneau de dessin ne prend pas la taille du panel jusqu'à ce qu'on redimensionne l'interface de l'application.  
+* **La modification des tanks:** quand on veut modifier un tank, on voit sur la nouvelle fenêtre un tank bleu alors que la cloueur n'est pas sélectionnée.  
+* **Le panneau des tanks:** lors de l'ajout d'un grand nombre de tanks, le panel s'élargie. Pour corriger ce bug, il faudra mettre un JScrollPane à la place du JPanel.
 
-* L’amélioration de la redimensionnalité de l’arène.
-* Ajouter le défilement au panel des tanks.
+# TODO:
+
+* L’amélioration graphique de l'application.  
+* L’amélioration des scripts.  
+* Rajouter des sons.  
+* Créer des levels.  
+* Permettre à l'utilisateur de rajouter et déplacer des murs.  
