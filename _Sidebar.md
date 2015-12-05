@@ -11,12 +11,13 @@
  * **[Les sources utilisées](#les-sources-utilis%C3%A9es)**  
 * **[L'architecture de l'application](#larchitecture-de-lapplication)**  
 * **[Les packages](#les-packages)**  
-   * **[Graphics](#graphics)**  
-    * **[Intelligences](#intelligences)**  
-    * **[Physics](#physics)**  
-    * **[Sensors](#sensors)**  
+ * **[Graphics](#graphics)**  
+ * **[Intelligences](#intelligences)**  
+ * **[Physics](#physics)**  
+ * **[Sensors](#sensors)**  
 * **[Le manuel de l'utilisation](#le-manuel-de-lutilisation)**  
  * **[Mode Dev](#mode-dev)**  
  * **[Mode Jeu](#mode-jeu)**  
  * **[Mode Debug](#mode-debug)**  
+* **[La liste des bugs](#la-liste-des-bugs)**  
 * **[TODO](#todo)**  
